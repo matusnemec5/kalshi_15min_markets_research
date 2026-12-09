@@ -1,0 +1,20 @@
+# Secrets: never commit API keys or settings files
+.env
+.env*
+*.pem
+*.key
+
+# Raw exchange exports contain account activity (deposits, withdrawals)
+Kalshi-Recent-Activity*.csv
+
+# Downloaded data caches and live bot logs/state
+btc15m_backtest_data/
+eth15m_backtest_data/
+btc15m_live_data/
+eth15m_live_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
